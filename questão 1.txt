@@ -1,0 +1,41 @@
+
+  Import java.util.scanner;
+public classe entrada de dados {
+public static void main (string [] args) {
+    scanner Dteclado = new scanner(systema.in);
+    Double N1,N2,N3,N4,N5,N6,N7,N8;B1,B2,B3,B4;S1,S2,NF;
+    System.out.println("Digite a N1");
+    N1=Dteclado.nextDouble();
+    System.out.println("Digite a N2");
+    N2=Dteclado.nextDouble();
+    System.out.println("Digete a N3");
+    N3=Dteclado.nextDouble();
+    System.out.println("Digete a N4");
+    N4=Dteclado.nextDouble();
+    System.out.println("Digete a N5");
+    N5=Dteclado.nextDouble();
+    System.out.println("Digete a N6");
+    N6=Dteclado.nextDouble();
+    System.out.println("Digete a N7");
+    N7=Dteclado.nextDouble();
+    System.out.println("Digete a N8");
+    N8=Dteclado.nextDouble();
+    Bimestre1=(N1+N2)/2;
+    Bimestre2=(N3+N4)/2;
+    Bimestre3=(N5+N6)/2;
+    Bimestre4=(N7+N8)/2;
+    Semestre1=(Bimestre1+Bimestre2)/2;
+    Semestre2=(Bimestre2+Bimestre2)/2;
+    Nota final=(Semestre1+Semestre2)/2;
+    System.out.println(Bimestre1);
+    System.out.println(Bimestre2);
+    System.out.println(Bimestre1);
+    System.out.println(Bimestre3);
+    System.out.println(Bimestre4);
+    System.out.println(Bimestre2);
+    System.out.println(Media final);
+    }
+    }
+    
+
+                                                                    

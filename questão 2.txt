@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Entradadedados {
+public static void main(String[]args){
+   Sconner Dteclado = new Scanner(System.in);
+   Double Celsius,Kelvin, Fonrinhait;
+   System.out.println("Digite o celsius");
+   celsius= Dteclado.nextDouble();
+   Fonrinhait= (celsius * 9/5)+32;
+   Kelvin = celsius + 273.15;
+    System.out.println("temperatura em celsiu:" + celsius);
+    System.out.println("temperatura em Fonrinhait:" + Fonrinhait);
+    System.out.println("temperatura em Kelvin:" + Kelvin);
+  }
+}
+     
+	
